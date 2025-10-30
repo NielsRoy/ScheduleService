@@ -9,6 +9,11 @@ export class SubjectGroup {
   @PrimaryGeneratedColumn()
   id: number;
 
+  @Column({
+    default: 0,
+  })
+  spots: number;
+
   @Column()
   group: string;
 

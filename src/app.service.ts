@@ -47,6 +47,7 @@ export class AppService {
 
       planEntry?.groups.push({
         subjectGroupId: sg.id,
+        spots: sg.spots,
         group: sg.group,
         teacher: sg.teacher.name,
         schedules: scheduleDtos,
